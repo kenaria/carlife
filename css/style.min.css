@@ -209,16 +209,17 @@ section {
 .header {
   padding: 1.38889vw 0;
   background: #0E0E0E;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
   transition: 0.3s linear;
   top: -5.55556vw;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  z-index: 99999999;
 }
 .header__wrapper {
   display: flex;
   align-items: center;
   justify-content: space-between;
   position: relative;
-  z-index: 999999;
+  z-index: 99999999;
   overflow-x: clip;
 }
 .header__nav {
@@ -253,7 +254,6 @@ section {
   width: 100%;
   transform: translateY(5.55556vw);
   background: #0E0E0E !important;
-  z-index: 99999;
 }
 .header-scroll:before {
   content: "";
@@ -486,6 +486,7 @@ section {
   margin-top: -5.556vw;
   padding-top: 17.014vw;
   position: relative;
+  background: transparent;
 }
 .mainscreen__fon {
   position: absolute;
@@ -495,7 +496,7 @@ section {
      object-fit: cover;
   top: 0;
   left: 0;
-  z-index: 0;
+  z-index: -1;
 }
 .mainscreen .fon-desctop {
   display: block;
